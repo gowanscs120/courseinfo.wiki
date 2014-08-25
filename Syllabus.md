@@ -76,3 +76,25 @@ If you have 8 late days remaining at the end of the semester you will get a 2% b
 | 14   | Git, Hadoop, AWS                       | Online                | 11/27 (Thanksgiving - no lecture)
 | 15   | Git, Hadoop, AWS, Final Review         | Online                | 12/4
 | 16   | FINAL                                  | NA                    | 12/11 - At Class Time
+
+## Cheating
+
+Absolutely **NO** cheating is tolerated in this class.
+First offense will result in a **ZERO** on the exam, quiz, or homework and notification to the college of the offense.
+Second offense will result in a **F** in the course and notification to the college of the offense.
+
+The academic integrity policy for the college can be found [here](https://www.sbcc.edu/boardoftrustees/files/policies/AP%205231.6%20Academic%20Integrity.pdf).
+
+More specifically to this course you may NOT:
+* copy any code from a fellow student by eye or otherwise
+* any code used from the internet must be cited (link to the page where the code is) in the code
+
+This course utilizes [Jplag](http://jplag.ipd.kit.edu/), Java software that will detect cheating. It will detect variable name changes and whether or not the same logic was used in the program regardless of line ordering.
+
+## Course Resources
+
+* Book: [Big Java, Objects First, 5th Edition](http://www.wiley.com/WileyCDA/WileyTitle/productCd-EHEP002512.html)
+* Eclipse IDE for Java Developers: https://www.eclipse.org/
+  * Click Download Button
+  * Click Your operating system to the right of "Eclipse IDE for Java Developers"
+  * Click Green download arrow
