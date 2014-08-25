@@ -11,7 +11,7 @@
 
 * Lecture Location: H 241
 
-* Lecture Hours: 3:00 - 5:00
+* Lecture Time: Thursday, 3:00 - 5:00
 
 * Wednesday Lab Hours: 12:45 - 3:35
 
@@ -93,8 +93,13 @@ This course utilizes [Jplag](http://jplag.ipd.kit.edu/), Java software that will
 
 ## Course Resources
 
-* Book: [Big Java, Objects First, 5th Edition](http://www.wiley.com/WileyCDA/WileyTitle/productCd-EHEP002512.html)
+* Book: [Big Java, Objects First, 5th Edition](http://www.wiley.com/WileyCDA/WileyTitle/productCd-EHEP002512.html).
+Please use any LEGAL means possible to reduce the cost of the text, but the text is REQUIRED and will be necessary to be successful in the course.
 * Eclipse IDE for Java Developers: https://www.eclipse.org/
   * Click Download Button
   * Click Your operating system to the right of "Eclipse IDE for Java Developers"
   * Click Green download arrow
+
+## DSPS Exam Proctoring
+
+If you have special needs for exams you must follow the steps outlined by DSPS [here.](http://wfs.sbcc.edu/faculty/lrvasquez/DSPS%20website%20links/DSPS%20Steps%20for%20Test%20Accommodation.pdf)
