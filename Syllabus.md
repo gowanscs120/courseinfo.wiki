@@ -23,12 +23,12 @@
 
 Welcome to CS 120 - Java Programming.
 This course is a study of object-oriented programming in Java with an emphasis in object-oriented design.
-This not a course intended to make you an expert in Java, but to teach you the fundamentals of any object-oriented language.
+This is not a course intended to make you an expert in Java, but to teach you the fundamentals of any object-oriented language.
 
 The goals of this course are to teach you:
-* how to approach a problem from an object-oriented perspective
-* how to design solutions to problems using object-oriented tools (UML)
-* fundamentals of object-oriented programming using Java
+* How to approach a problem from an object-oriented perspective
+* How to design solutions to problems using object-oriented tools (UML)
+* Fundamentals of object-oriented programming using Java
 
 ## Grading Breakdown
 
@@ -40,7 +40,7 @@ The course work will consist of:
 * 10% Midterm
 * 15% Final
 
-All grades will be determine numerically and will result in a letter grade by:
+All grades will be determine numerically and will result in a letter grade with a standard breakdown of:
 * A = 90% - 100%
 * B = 80% - 89%
 * C = 70% - 79%
@@ -51,10 +51,10 @@ All grades will be determine numerically and will result in a letter grade by:
 ### Late Assignments (Homework Only)
 
 You will be given 8 late days for the semester to spend as you see fit.
-You can turn in one assignment 8 days late without penalty OR you can turn 8 assignments in 1 day late.
+For example, you could turn in one assignment 8 days late without penalty OR you could turn 8 assignments in 1 day late.
 At the end of the semester any unused late days will be mulitplied by 0.25, rounded down, and added to your final grade as a percentage.
-If you have 8 late days remaining at the end of the semester you will get a 2% bump to your final grade.
-**Late Days cannot be used to extend homework turnins past the last day of instruction.**
+For example, if you have 8 late days remaining at the end of the semester you will get a 2% bump to your final grade.
+**Late Days cannot be used to extend homework turnins past the last day of instruction (Saturday, December 6th).**
 
 ## Course Schedule (Tentative)
 
@@ -66,7 +66,7 @@ If you have 8 late days remaining at the end of the semester you will get a 2% b
 | 4    | Numbers, Input, Output, String Basics  | 4.1 - 4.5             | 9/18
 | 5    | Decisions                              | 5.1 - 5.4, 5.7        | 9/25
 | 6    | Loops                                  | 6.1 - 6.3             | 10/2
-| 7    | MIDTERM, Array Lists, Hash Maps        | 7.7                   | 10/9
+| 7    | MIDTERM, Array Lists, Hash Maps        | 7.7, Online           | 10/9
 | 8    | Designing Classes                      | 8 - All               | 10/16
 | 9    | Inheritance                            | 9.1 - 9.5             | 10/23
 | 10   | Interfaces                             | 10.1 -10.5            | 10/30
