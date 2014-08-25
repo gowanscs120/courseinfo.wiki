@@ -58,5 +58,21 @@ If you have 8 late days remaining at the end of the semester you will get a 2% b
 
 ## Course Schedule (Tentative)
 
-| Week | Topic | Required Reading | Date of Lecture |
-|:____:|:_____:|:________________:|:_______________:|
+| Week | Topic                                  | Required Reading      | Date of Lecture |
+|:----:|:-----:                                 |:----------------:     |:---------------:|
+| 1    | Introduction                           | 1.3 - 1.6, 2.1 - 2.8  | 8/28
+| 2    | Implementing Classes                   | 3 - All               | 9/4
+| 3    | Implementing Classes                   | 3 - All               | 9/11
+| 4    | Numbers, Input, Output, String Basics  | 4.1 - 4.5             | 9/18
+| 5    | Decisions                              | 5.1 - 5.4, 5.7        | 9/25
+| 6    | Loops                                  | 6.1 - 6.3             | 10/2
+| 7    | MIDTERM, Array Lists, Hash Maps        | 7.7                   | 10/9
+| 8    | Designing Classes                      | 8 - All               | 10/16
+| 9    | Inheritance                            | 9.1 - 9.5             | 10/23
+| 10   | Interfaces                             | 10.1 -10.5            | 10/30
+| 11   | Input/Output                           | 11.1 - 11.3           | 11/6
+| 12   | Exception Handling                     | 11.4 - 11.5           | 11/13
+| 13   | Classes and Their Responsibilities     | 12 - All              | 11/20
+| 14   | Git, Hadoop, AWS                       | Online                | 11/27 (Thanksgiving - no lecture)
+| 15   | Git, Hadoop, AWS, Final Review         | Online                | 12/4
+| 16   | FINAL                                  | NA                    | 12/11 - At Class Time
