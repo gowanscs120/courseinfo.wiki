@@ -13,9 +13,9 @@
 
 * Lecture Time: Thursday, 3:00 - 5:00
 
-* Wednesday Lab Hours: 12:45 - 3:35
+* Tuesday Lab Hours: 12:45 - 3:35 with Strenn
 
-* Thursday Lab Hours: 5:15 - 8:05
+* Thursday Lab Hours: 5:15 - 8:05 with Gowans
 
 * Lab Location: H 245
 
@@ -33,9 +33,8 @@ The goals of this course are to teach you:
 ## Grading Breakdown
 
 The course work will consist of:
-* 50% Homework
+* 60% Homework
 * 10% Weekly Quizes
-* 10% Weekly Labs
 * 5% In-Class Assignments
 * 10% Midterm
 * 15% Final
