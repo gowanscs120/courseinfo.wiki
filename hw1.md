@@ -5,6 +5,7 @@
 * Become familiar with the lab environment.
 * Get used to Eclipse, the development environment you will be using for this class.
 * Introduce you to a basic Java application.
+* Introduce you to testing your code.
 * Learn how to submit assignments on moodle.
 
 ## Login
@@ -25,24 +26,79 @@ My name is Arnold David Gowans so my project name would be: `adgowans-hw1` which
 1. Create a new class. Right click the `edu.sbcc.hw1` package on the left and select New -> Class.  In the "Name:" field type `Car`. Click "Finish".
 1. In the file that opened replace all the contents with the following:
 
-  ```Java
+  ```java
   package edu.sbcc.hw1;
 
   public class Car {
 
-  // ***** Behaviors (Methods) *****
-  public void accelerate(Integer amountToIncreaseBy) {
-    speed = speed + amountToIncreaseBy;
-  }
+  	// ***** Behaviors (Methods) *****
+  	public void accelerate(Integer amountToIncreaseBy) {
+  		speed = speed + amountToIncreaseBy;
+  	}
 
-  public void decelerate() {
-    // TODO YOUR CODE GOES HERE
-  }
+  	public Integer getSpeed() {
+  		return speed;
+  	}
 
+  	public void decelerate(Integer amountToDecreaseBy) {
+  		// TODO YOUR CODE GOES HERE
+  	}
 
-  // ***** Attributes (Instance variables) *****
-  private Integer speed;
+  	// ***** Attributes (Instance variables) *****
+  	private Integer speed = 0;
 
-  // TODO YOUR INSTANCE VARIABLE GOES HERE
+  	// TODO YOUR INSTANCE VARIABLE GOES HERE
+
   }
   ```
+1. On the keyboard press: `Ctrl + Shift + F`. This will auto format your code. Get in the habit of using it regularly.
+1. Create another new class as above but this time named `Main`.
+1. In the file that opened replace all the contents with the following:
+
+  ```java
+  package edu.sbcc.hw1;
+
+  public class Main {
+
+  	public static void main(String[] args) {
+  		Car myEclipse = new Car();
+  		System.out.println("Current speed of my Eclipse: "
+  				+ myEclipse.getSpeed());
+  		System.out.println("Increasing Speed by 5");
+  		myEclipse.accelerate(5);
+  		System.out.println("Current speed of my Eclipse: "
+  				+ myEclipse.getSpeed());
+
+  		Car myBMW = new Car();
+  		// TODO YOUR CODE GOES HERE
+
+  		// TESTS
+  		System.out.println();
+  		System.out.println("TESTS");
+  		System.out.println("-----");
+  		System.out.println("TEST 1 -> Expected Value: " + 5 + " Actual Value: "
+  				+ myEclipse.getSpeed());
+  		System.out.println("TEST 2 -> Expected Value: " + 20 + " Actual Value: "
+  				+ myBMW.getSpeed());
+  		myBMW.decelerate(5);
+  		System.out.println("TEST 3 -> Expected Value: " + 15 + " Actual Value: "
+  				+ myBMW.getSpeed());
+  		myBMW.decelerate(0);
+  		System.out.println("TEST 4 -> Expected Value: " + 15 + " Actual Value: "
+  				+ myBMW.getSpeed());
+  		myBMW.decelerate(2);
+  		System.out.println("TEST 5 -> Expected Value: " + 13 + " Actual Value: "
+  				+ myBMW.getSpeed());
+  		System.out.println("Each test is worth 2 points for a total of 10 Points.");
+  	}
+  }
+  ```
+11. Run the application. Click the white arrow in the green circle to run your application.
+
+12. You should see the output of the application in the "Console" window.
+
+## Your Asignment
+
+Edit the code in both the Car.java file and Main.java file wherever you see a **TODO** such that all the tests pass (Expected value = Actual value) when you run the application.
+
+## Turn-in

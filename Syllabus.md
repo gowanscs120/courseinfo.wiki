@@ -11,7 +11,7 @@
 
 * Lecture Location: H 241
 
-* Lecture Time: Thursday, 3:00 - 5:00
+* Lecture Time: Thursday, 3:00 - 5:05
 
 * Tuesday Lab Hours: 12:45 - 3:35 with Strenn
 
@@ -39,7 +39,7 @@ The course work will consist of:
 * 10% Midterm
 * 15% Final
 
-All grades will be determine numerically and will result in a letter grade with a standard breakdown of:
+All grades will be determined numerically and will result in a letter grade with a standard breakdown of:
 * A = 90% - 100%
 * B = 80% - 89%
 * C = 70% - 79%
@@ -50,9 +50,15 @@ All grades will be determine numerically and will result in a letter grade with 
 ### Late Assignments (Homework Only)
 
 You will be given 8 late days for the semester to spend as you see fit.
+
 For example, you could turn in one assignment 8 days late without penalty OR you could turn 8 assignments in 1 day late.
+
+An assignment is considered 1 day late up to 24 hours after the due date, 2 days late up to 48 hours after the due date, etc.
+
 At the end of the semester any unused late days will be mulitplied by 0.25, rounded down, and added to your final grade as a percentage.
+
 For example, if you have 8 late days remaining at the end of the semester you will get a 2% bump to your final grade.
+
 **Late Days cannot be used to extend homework turnins past the last day of instruction (Saturday, December 6th).**
 
 ## Course Schedule (Tentative)
@@ -85,7 +91,7 @@ Second offense will result in a **F** in the course and notification to the coll
 The academic integrity policy for the college can be found [here](https://www.sbcc.edu/boardoftrustees/files/policies/AP%205231.6%20Academic%20Integrity.pdf).
 
 More specifically to this course you may NOT:
-* copy any code from a fellow student by eye or otherwise
+* copy any code from a fellow student by eye or other means
 * any code used from the internet must be cited (link to the page where the code is) in the code
 
 This course utilizes [Jplag](http://jplag.ipd.kit.edu/), Java software that will detect cheating. It will detect variable name changes and whether or not the same logic was used in the program regardless of line ordering.
