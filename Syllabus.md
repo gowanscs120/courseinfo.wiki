@@ -25,10 +25,12 @@ Welcome to CS 120 - Java Programming.
 This course is a study of object-oriented programming in Java with an emphasis in object-oriented design.
 This is not a course intended to make you an expert in Java, but to teach you the fundamentals of any object-oriented language.
 
-The goals of this course are to teach you:
+The general goals of this course are to teach you:
 * How to approach a problem from an object-oriented perspective
 * How to design solutions to problems using object-oriented tools (UML)
 * Fundamentals of object-oriented programming using Java
+
+Specific Student Learning Outcomes are listed in the course schedule.
 
 ## Grading Breakdown
 

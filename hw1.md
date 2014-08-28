@@ -47,8 +47,6 @@ My name is Arnold David Gowans so my project name would be: `adgowans-hw1` which
   	// ***** Attributes (Instance variables) *****
   	private Integer speed = 0;
 
-  	// TODO YOUR INSTANCE VARIABLE GOES HERE
-
   }
   ```
 1. On the keyboard press: `Ctrl + Shift + F`. This will auto format your code. Get in the habit of using it regularly.
@@ -61,6 +59,7 @@ My name is Arnold David Gowans so my project name would be: `adgowans-hw1` which
   public class Main {
 
   	public static void main(String[] args) {
+      // SETUP DO NOT EDIT
   		Car myEclipse = new Car();
   		System.out.println("Current speed of my Eclipse: "
   				+ myEclipse.getSpeed());
@@ -72,7 +71,7 @@ My name is Arnold David Gowans so my project name would be: `adgowans-hw1` which
   		Car myBMW = new Car();
   		// TODO YOUR CODE GOES HERE
 
-  		// TESTS
+  		// TESTS - DO NOT EDIT
   		System.out.println();
   		System.out.println("TESTS");
   		System.out.println("-----");
@@ -89,7 +88,7 @@ My name is Arnold David Gowans so my project name would be: `adgowans-hw1` which
   		myBMW.decelerate(2);
   		System.out.println("TEST 5 -> Expected Value: " + 13 + " Actual Value: "
   				+ myBMW.getSpeed());
-  		System.out.println("Each test is worth 2 points for a total of 10 Points.");
+  		System.out.println("Each test is worth 1 points for a total of 5 Points.");
   	}
   }
   ```
@@ -99,6 +98,28 @@ My name is Arnold David Gowans so my project name would be: `adgowans-hw1` which
 
 ## Your Asignment
 
+Here is the UML Class Diagram for this project:
+
+![UML Class Diagram](hw1UML.png)
+
 Edit the code in both the Car.java file and Main.java file wherever you see a **TODO** such that all the tests pass (Expected value = Actual value) when you run the application.
 
 ## Turn-in
+
+Use 7-zip to zip up your assignment.
+  * Open Windows Explore (Little Folder Icon)
+  * Navigate to your project.
+  * Right click your project folder and select 7-zip -> Add to yourproject.zip.
+
+Submit your assignment to moodle.
+  * Open a web browser.
+  * Navigate to [pipeline](http://pipeline.sbcc.edu).
+  * Login with your pipeline credentials.
+  * Click on class tab.
+  * Click on "Moodle 2" on the right.
+  * Click on the CS - 120 link.
+  * This is your gateway to the class and where all your assignments will be submitted.
+  **BECOME FAMILIAR WITH IT!**
+  * Click on Homework 1, and use the submission area to upload your zipped project and submit your assignment.
+
+## Congratulations on completing your first Java application and homework!!!
