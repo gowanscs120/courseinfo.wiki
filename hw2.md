@@ -13,7 +13,7 @@ You get to model a Rectangle in Java, yay!
 
 
 
-### Setup and Turn-in (Required)
+### Instructions
 
 1. Create a list of nouns and verbs from the bullets in the assignment section above in a txt file named `nounsAndVerbs.txt` using any editor of your choice.
 (My preference is vi, but use whatever is easiest for you. The lab and any Windows machine has Notepad.)
@@ -31,7 +31,7 @@ My project would look like: `adgowans-hw2`.
 1. Zip up your eclipse project (**NOT** workspace) using 7-zip (if on windows).
 1. Upload your project to Moodle 2.
 
-### Grading
+### Grading and Requirements
 
 * (0.5 points) You must have a text file named `nounsAndVerbs.txt` with the nouns and verbs list.
 * (0.5 points) You must have a PNG file named `uml.png`.
