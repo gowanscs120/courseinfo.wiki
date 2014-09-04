@@ -96,7 +96,7 @@ My name is Arnold David Gowans so my project name would be: `adgowans-hw1` which
 
 12. You should see the output of the application in the "Console" window.
 
-## Your Asignment
+## Your Assignment
 
 Here is the UML Class Diagram for this project:
 
