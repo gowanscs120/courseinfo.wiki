@@ -17,7 +17,7 @@ You get to model a Rectangle in Java, yay!
 
 1. Create a list of nouns and verbs from the bullets in the assignment section above in a txt file named `nounsAndVerbs.txt` using any editor of your choice.
 (My preference is vi, but use whatever is easiest for you. The lab and any Windows machine has Notepad.)
-1. Create a UML class diagram (as in class) from your nouns and verbs list using [Genmymodel](http://www.genmymodel.com/). You will need to create an account which is free.
+1. (Recommended but Optional) Create a UML class diagram (as in class) from your nouns and verbs list using [Genmymodel](http://www.genmymodel.com/). You will need to create an account which is free.
 1. Create a Java Project in eclipse. The name of your project must be as before first initial + second initial + lastname - hw2.
 My project would look like: `adgowans-hw2`.
 1. Create a package named `edu.sbcc.hw2`.
@@ -34,7 +34,7 @@ My project would look like: `adgowans-hw2`.
 ### Grading and Requirements
 
 * (0.5 points) You must have a text file named `nounsAndVerbs.txt` with the nouns and verbs list.
-* (0.5 points) You must have a PNG file named `uml.png`.
+* (1 point Extra Credit) You have a PNG file named `uml.png` with a screenshot of your Class diagram (3 layer boxes).
 * (0.5 points) Your Rectangle class must have an attribute(instance variable) named `width`.
 * (0.5 points) Your Rectangle class must have an attribute(instance variable) named `height`.
 * (1 point) All instance variables must be `private`.
@@ -45,3 +45,4 @@ My project would look like: `adgowans-hw2`.
 * (1 point) Your RectangleTester class must instantiate a minimum of 2 separate instances of your Rectangle class. (2 separate objects with unique variable names).
 * (1 point) Your RectangleTester class must have a minimum of 4 tests.
 * (1 point) Your RectangleTester class must be runnable (a Java application).
+* (0.5 point) Code documented with Comments
