@@ -2,7 +2,7 @@
 
 ## Objective
 
-To give you more practice with building Classes and instantiating instances of those classes (objects).
+To give you more practice with building Classes and working with objects.
 
 Key Concepts:
 
@@ -37,7 +37,7 @@ The first step in building our software product is to model a book and trilogy.
 
 ## Assignment
 
-1. First create a list of nouns and verbs from the bulleted points in the Problem section.
+1. First create a list of nouns and verbs from the bulleted points in the Problem section. (Hint: there are no verbs in this case).
 1. Drag and drop your list into your eclipse project.
 1. Next implement your Book class.
   * add instance variables from your noun list that are appropriate for a Book. (Hint: there are 3)
