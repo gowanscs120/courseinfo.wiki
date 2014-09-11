@@ -1,11 +1,10 @@
 # Software Setup
 
-If you would like to setup your own computer or laptop like the lab computers you will to install and configure the following:
+If you would like to setup your own computer or laptop like the lab computers you will want to install and configure the following:
 
 * Java JDK
 * Eclipse IDE
 * Gradle
-* Git
 
 # Detailed Instructions for Windows 8
 
@@ -28,6 +27,3 @@ If you would like to setup your own computer or laptop like the lab computers yo
   * Click Install.
   * Follow the installation instructions and accept the license agreement.
   * When asked to restart eclipse click *Yes*.
-1. Install Git
-  * Download git [here](windows.github.com)
-  * Double click the Installer
