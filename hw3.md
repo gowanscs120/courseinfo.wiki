@@ -8,7 +8,7 @@ Key Concepts:
 
 * Constructors
 * instance variables
-* setters and getters
+* setters and getters (mutators and accessors)
 * using instances of your classes
 * nouns and verbs list
 * uml class diagram
