@@ -29,7 +29,7 @@ The first step in building our software product is to model a book and trilogy.
 1. Create a new package in the project named `edu.sbcc.hw3`.
 1. Create a new class named `Book` inside your newly created package. **It must start with an upper case letter**. You will notice that the `.java` file that is created for you matches the name of the class. This is required by Java or the project won't build.
 1. Create a new class named `Trilogy` inside your newly created package.
-1. Download [this java file](Hw3Tester.java) and drag the file into your package.
+1. Download (Right click and select "Save link as ...") [this java file](Hw3Tester.java) and drag the file into your package.
 1. Double click on the file in eclipse to open it. You will see a bunch of red lines (errors).
 1. Mouse over the first `@Test`. A little pop up box will provide you with recommended solutions.
 1. Click on the Add Junit 4 library to the build path option. **IMPORTANT**
