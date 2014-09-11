@@ -45,7 +45,7 @@ The first step in building our software product is to model a book and trilogy.
     * a setter should follow the book's naming convention set{VariableName}. Example: `setAuthor`.
     * a getter should follow the book's naming convention get{VariableName}. Example: `getAuthor`.
   * implement a constructor that takes as arguments title, author, and publisher (in that order).
-1. You can now start running tests. To run the tests right click on the Hw3Tester.java file -> run as... Junit Test. You may get a box saying you have errors. Ignore it and click ok.
+1. You can now start running tests. To run the tests right click on the Hw3Tester.java file -> run as... Junit Test. You may get a box saying you have errors. Ignore it and click "Proceed".
 1. You will see some tests passed (green) and some tests failed (red) because we have not yet implemented our Trilogy class.
 1. Next implement your Trilogy class.
   * add instance variables from your noun list that are appropriate for a Trilogy. (Hint: there are 4).
