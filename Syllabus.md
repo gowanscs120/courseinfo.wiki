@@ -61,6 +61,8 @@ At the end of the semester any unused late days will be mulitplied by 0.25, roun
 
 For example, if you have 8 late days remaining at the end of the semester you will get a 2% bump to your final grade.
 
+**Once all late days are used up no assignments will be accepted late.**
+
 **Late Days cannot be used to extend homework turnins past the last day of instruction (Saturday, December 6th).**
 
 ## Course Schedule (Tentative)
