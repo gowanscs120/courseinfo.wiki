@@ -1,5 +1,13 @@
 # Homework 5 - Implementing the Address Book (20 points)
 
+## Objectives
+
+* More practice with classes and objects and using them together to solve a problem
+* Practice with decisions in Java
+* Practice with loops in Java
+* Practice with Lists in Java
+* Introduction to Hash Maps
+
 ## The problem
 
 We want to build an Address Book application to manage our contacts (think Outlook or Gmail).
