@@ -26,6 +26,12 @@ We want to build an Address Book application to manage our contacts (think Outlo
 * The address book must provide a way to advance to the next contact or the previous contact.
 * The Main application should always display the current contact after displaying a menu.
 
+## The UML
+
+I took everyone's UML who got it in on Wednesday and made a formal UML diagram for the assignment.
+
+![address book UML](umlAddressBook.png)
+
 ## Setup
 
 1. Create a new Java Project in Eclipse.
