@@ -53,7 +53,7 @@ Implement the address book application by filling in code in the methods and con
 Ensure all your tests pass. I will provide you with two sets of test. The first set will be provided for you on 9/25.
 The second set of tests will be provided for you the week after. Your final grade will be determined by the second set of tests.
 
-## Suggest Development Flow
+## Suggested Development Flow
 
 1. Be sure to read all java docs in the code for tips.
 1. Ensure all the "Contact Tests" pass first. (Don't worry about custom fields the first week).
