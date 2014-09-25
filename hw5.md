@@ -52,6 +52,10 @@ Example: `adgowans-hw5`
 Implement the address book application by filling in code in the methods and constructors provided.
 Ensure all your tests pass. I will provide you with two sets of test. The first set will be provided for you on 9/25.
 The second set of tests will be provided for you the week after. Your final grade will be determined by the second set of tests.
+Remember that you can run your tests by right clicking on the project | run as | Junit test.
+The goal is to make the bar green. You can view the details about failed tests by clicking on one of the tests and viewing the Failure trace.
+If you click on the failure trace it will take you to the code where the failure happened.
+You can also use the debugger to step through your code and watch what is happening.
 
 ## Suggested Development Flow
 
