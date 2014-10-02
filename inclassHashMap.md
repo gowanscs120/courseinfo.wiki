@@ -3,6 +3,7 @@
 Implement a method that takes a `String` as a parameter and returns a `HashMap<String,Integer>`.
 The `HashMap` should should have each 1-gram found in the `String` as a key, and the value should be the number of times the word occurs in the String.
 A 1-gram is a single word separated from other words by white space.
+N-gram processing is process used in Natural Language Processing, a fascinating area of Computer Science.
 
 Your method should look like:
 
@@ -34,6 +35,6 @@ The resulting HashMap should look like:
 | with      | 1     |
 | repeating | 1     |
 
-You can use `substring` and `charAt` to extract the words from the `String` passed in.
+You can use `substring` and `indexOf` to extract the words from the `String` passed in.
 
 You can use `HashMap` methods put and get to load up your `HashMap`.
