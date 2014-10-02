@@ -5,7 +5,7 @@
 
 * Office Hours: Thursday 11:00 - 1:00
 
-* Office Location: CS Lab - H 245
+* Office Location: CS Lab - H245 (Back Room)
 
 * E-mail: gowans@sbcc.edu
 
