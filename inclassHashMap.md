@@ -13,7 +13,7 @@ public HashMap<String,Integer> count1Grams(String inputString) {
 
   // TODO your code goes here
 
-  return oneGram;
+  return oneGramCounts;
 }
 ```
 
