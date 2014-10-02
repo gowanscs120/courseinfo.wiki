@@ -1,17 +1,18 @@
 # In-class Exercise (Hash Maps - 20 Points)
 
 Implement a method that takes a `String` as a parameter and returns a `HashMap<String,Integer>`.
-The `HashMap` should should have each word found in the `String` as a key, and the value should be the number of times the word occurs in the String.
+The `HashMap` should should have each 1-gram found in the `String` as a key, and the value should be the number of times the word occurs in the String.
+A 1-gram is a single word separated from other words by white space.
 
 Your method should look like:
 
 ```java
-public HashMap<String,Integer> countWords(String inputString) {
-  HashMap<String,Integer> wordCounts = new HashMap<String,Integer>();
+public HashMap<String,Integer> count1Grams(String inputString) {
+  HashMap<String,Integer> oneGramCounts = new HashMap<String,Integer>();
 
   // TODO your code goes here
 
-  return wordCounts;
+  return oneGram;
 }
 ```
 
