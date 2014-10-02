@@ -74,10 +74,10 @@ For example, if you have 8 late days remaining at the end of the semester you wi
 | 3    | Implementing Classes                   | 3 - All               | 9/11
 | 4    | Input, Output, String Basics, Lists    | 4.1.2, 4.3, 4.5, 7.7 - 7.7.4 | 9/18
 | 5    | Decisions, while loops                 | 5.1 - 5.4, 5.7, 6.1   | 9/25
-| 6    | for Loops, Hash Maps                   | 6.1 - 6.3, online     | 10/2
-| 7    | Hash Maps                              | Online                | 10/9
-| 8    | MIDTERM, Designing Classes             | 8 - All               | 10/16
-| 9    | Inheritance                            | 9.1 - 9.5             | 10/23
+| 6    | for Loops, Hash Maps                   | 6.3, online           | 10/2
+| 7    | Review                                 | Online                | 10/9
+| 8    | MIDTERM                                | 8 - All               | 10/16
+| 9    | Designing Classes, Inheritance         | 9.1 - 9.5             | 10/23
 | 10   | Interfaces                             | 10.1 -10.5            | 10/30
 | 11   | Input/Output                           | 11.1 - 11.3           | 11/6
 | 12   | Exception Handling                     | 11.4 - 11.5           | 11/13
