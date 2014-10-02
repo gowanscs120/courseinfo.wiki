@@ -44,6 +44,7 @@ Example: `adgowans-hw5`
   * [MenuSystem.java](MenuSystem.java)
   * [Main.java](Main.java)
   * [Week1Tests.java](Week1Tests.java)
+  * [Week2Tests.java](Week2Tests.java)
 1. Resolve any compile errors as in homework 3 by mousing over the first occurrence of `@Test` and adding JUnit to the build path.
 
 
