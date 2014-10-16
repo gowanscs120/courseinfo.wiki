@@ -127,6 +127,3 @@ There is no quiz due for the week of the midterm, (before the midterm at 3). Use
      System.out.print(i + ",");
   }
   ```
-
-
-## Example coding questions:
