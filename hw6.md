@@ -13,7 +13,7 @@ This homework assignment consists of two problems.
 Implement a superclass Person. Make two classes, Student and Instructor, that inherit from Person.
 A person has a name and a year of birth. A student has a major, and an instructor has a salary.
 Write the class declarations, the constructors, and the methods toString for all classes.
-The public interface and general setup are provided below along with the unit tests used for grading.
+The general setup is provided below along with the unit tests used for grading.
 
 ### Problem 2
 
@@ -23,7 +23,7 @@ Supply a method toString that prints the manager's name, department, and salary.
 Make a class Executive inherit from Manager.
 Supply appropriate toString methods for all classes.
 Supply a test program that tests these classes and methods.
-The public interface and general setup are provided below along with the unit tests used for grading.
+The general setup is provided below along with the unit tests used for grading.
 
 ## The UML
 
