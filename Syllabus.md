@@ -78,9 +78,9 @@ For example, if you have 8 late days remaining at the end of the semester you wi
 | 7    | Review                                 | Online                | 10/9
 | 8    | MIDTERM                                | 8 - All               | 10/16
 | 9    | Designing Classes, Inheritance         | 9.1 - 9.5             | 10/23
-| 10   | Interfaces                             | 10.1 -10.5            | 10/30
-| 11   | Input/Output and Exception Handling    | 11 - All              | 11/6
-| 12   | Classes and Their Responsibilities     | 12 - All              | 11/13
+| 10   | Inheritance                             |  9.1 - 9.5           | 10/30
+| 11   | Interfaces   | 10.1 -10.5              | 11/6
+| 12   | Input/Output and Exception Handling     | 11 - All              | 11/13
 | 13   | Classes and Their Responsibilities     | 12 - All              | 11/20
 | 14   | Git, Hadoop, AWS                       | Online                | 11/27 (Thanksgiving - no lecture)
 | 15   | Git, Hadoop, AWS, Final Review         | Online                | 12/4
