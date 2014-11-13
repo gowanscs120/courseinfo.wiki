@@ -22,12 +22,12 @@ This banking system will support the following:
 * deposit and withdrawal methods should throw an Exception when they don't pass validation
 * over drawing any account is allowed but a fee is subtracted from the balance, regardless if the balance is already negative
 * if an account already has a negative balance another withdrawal can't be made
-* savings accounts accrue interest whenever the calculateInterest method is called: `balance = balance * interestRate/365`. This amount is then added to the balance.
+* savings accounts accrue interest whenever the calculateInterest method is called: `amount = balance * interestRate/365`. This amount is then added to the balance.
 * whenever a withdrawal is made from a checking account a fee is subtracted from the balance.
 * all thrown exceptions should be handled
-* deposit and withdraw methods return a some string the explains the results of the method call
+* deposit and withdraw methods return some string that explains the results of the method call
 * Your accounts in your BankingSystem implementation should be stored in a List and should be declared with an interface: `private List<Account> accounts;`
-* You can add any other public interface elements your want, but at a minimum the above UML should be completely implemented
+* You can add any other public interface elements you want, but at a minimum the above UML should be completely implemented
 * You can use `Collections.sort(Comparable)` to sort your list which should be used when you display the accounts
 * All classes and public methods must be documented with javadocs.
 * All implementations must use meaningful variable names.
