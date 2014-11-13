@@ -29,6 +29,9 @@ This banking system will support the following:
 * Your accounts in your BankingSystem implementation should be stored in a List and should be declared with an interface: `private List<Account> accounts;`
 * You can add any other public interface elements your want, but at a minimum the above UML should be completely implemented
 * You can use `Collections.sort(Comparable)` to sort your list which should be used when you display the accounts
+* All classes and public methods must be documented with javadocs.
+* All implementations must use meaningful variable names.
+* Complex implementation details should be commented.
 
 ## Setup
 
