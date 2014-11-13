@@ -2,5 +2,3 @@
 1 checking2 500 0.40
 2 savings1 200 0.035
 2 savings2 500 0.03
-3 moneymarket1 3000 0.05  500 1000
-3 moneymarket2 8000 0.0475 1000  2500
