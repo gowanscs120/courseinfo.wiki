@@ -40,7 +40,6 @@ This banking system will support the following:
 1. Create a class called Account.
 1. Create a class called Savings.
 1. Create a class called Checking.
-1. Create a class called MoneyMarket.
 1. Create a class called BankingSystem.
 1. Create a class called Main.
 1. Implement all classes based on UML diagram and also generate getters and setters for all instance variables.
