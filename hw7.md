@@ -32,6 +32,7 @@ This banking system will support the following:
 * All classes and public methods must be documented with javadocs.
 * All implementations must use meaningful variable names.
 * Complex implementation details should be commented.
+* deposit and withdraw methods return a string which should be a message that includes the results of the deposit or withdraw call.
 
 ## Setup
 
