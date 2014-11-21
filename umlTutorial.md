@@ -89,3 +89,5 @@ This is a tutorial to introduce you to [Genmymodel](http://www.genmymodel.com/),
     * Notice that a constructor has been added that allows a caller to construct a Company and initialize its attributes.
   * Create setters and getters for Employee.java
   * Create constructor for Employee.java
+
+Created by David Gowans
