@@ -177,4 +177,178 @@ A good basic starting point for big-O notation can be found [here](http://en.wik
 
 ## Git - Version Control
 
+Unfortunately we did not have time to dig into Git in depth.
+
+However, you should realize that version control systems seek to solve two major problems in software development:
+
+1. Multiple people working with the same code base
+1. Keeping a history of all changes made to a code base
+
 ## Hadoop - A map reduce framework
+
+We spent a good hour covering the basics of Hadoop.
+I understand it is a lot to take in at once.
+
+Hadoop is one of the most important developments with respect to java in the last decade.
+
+It helps resolve two major problems:
+
+1. Provide a common structure for solving map reduce problems
+1. Do it fast so we can process large amounts of data concurrently
+
+Many computer science problems can be solved using Map-Reduce.
+
+From [Wikipedia](http://en.wikipedia.org/wiki/MapReduce):
+
+"A MapReduce program is composed of a Map() procedure that performs filtering and sorting (such as sorting students by first name into queues, one queue for each name) and a Reduce() procedure that performs a summary operation (such as counting the number of students in each queue, yielding name frequencies)."
+
+We leveraged Map-Reduce and eventually Hadoop to solve our Unigram problem of breaking input strings into words.
+
+The easiest entry point to Hadoop is to use MRUnit (Junit with extra stuff) to test our map and reduce methods.
+
+You must first start a gradle project and include the following dependency section in the "build.gradle" file:
+
+  ```bash
+  dependencies {
+    compile 'org.apache.hadoop:hadoop-common:2.4.0'
+    compile 'org.apache.hadoop:hadoop-core:1.2.1'
+    compile group: 'commons-collections', name: 'commons-collections', version: '3.2'
+    compile 'net.sf.opencsv:opencsv:2.3'
+    compile 'com.amazonaws:aws-java-sdk:1.8.8'
+    compile 'com.google.code.gson:gson:2.2.4'
+
+    testCompile group: 'org.apache.mrunit', name: 'mrunit', version: '1+', classifier: 'hadoop1'
+    testCompile group: 'junit', name: 'junit', version: '4.+'
+  }
+  ```
+
+  We then used the following classes:
+
+  ```java
+  public class MyMapper extends Mapper<LongWritable, Text, Text, Text> {
+
+  	@Override
+  	protected void map(LongWritable key, Text value, Context context) {
+  		String line = value.toString();
+  		String[] words = line.split(" ");
+  		for (String word : words) {
+  			System.out.println(word);
+  			try {
+  				context.write(new Text(word), new Text("anything"));
+  			} catch (IOException | InterruptedException e) {
+  				e.printStackTrace();
+  			}
+  		}
+  	}
+
+  }
+  ```
+
+  ```java
+  public class MyReducer extends Reducer<Text, Text, Text, Text> {
+
+  	@Override
+  	public void reduce(Text key, Iterable<Text> values, Context context) {
+  		int count = 0;
+  		for (Text value : values) {
+  			count += 1;
+  		}
+
+  		try {
+  			context.write(key, new Text(Integer.toString(count)));
+  		} catch (IOException | InterruptedException e) {
+  			e.printStackTrace();
+  		}
+  	}
+
+  }
+  ```
+
+  ```java
+  public class MyTests {
+
+  	private MapReduceDriver<LongWritable, Text, Text, Text, Text, Text> mapReduceDriver;
+
+  	private List<String> mapInputLines;
+  	private List<String> reduceOutputLines;
+
+  	@Before
+  	public void setUp() throws IOException {
+
+  		MyMapper mapper = new MyMapper();
+  		MyReducer reducer = new MyReducer();
+  		mapReduceDriver = MapReduceDriver.newMapReduceDriver(mapper, reducer);
+
+  		File mapInputFile = new File(this.getClass().getClassLoader()
+  				.getResource("edu/sbcc/hadoop/_mapInput").getFile());
+  		mapInputLines = Files.readAllLines(
+  				Paths.get(mapInputFile.getAbsolutePath()),
+  				Charset.defaultCharset());
+
+  		File reduceOutputFile = new File(this.getClass().getClassLoader()
+  				.getResource("edu/sbcc/hadoop/_reduceOutput").getFile());
+  		reduceOutputLines = Files.readAllLines(
+  				Paths.get(reduceOutputFile.getAbsolutePath()),
+  				Charset.defaultCharset());
+  	}
+
+  	@Test
+  	public void testMapReduce() throws IOException {
+
+  		for (String line : mapInputLines) {
+  			mapReduceDriver.addInput(new LongWritable(), new Text(line));
+  		}
+
+  		for (String line : reduceOutputLines) {
+  			String[] parts = line.split(",");
+  			mapReduceDriver.addOutput(new Text(parts[0].trim()), new Text(
+  					parts[1].trim()));
+  		}
+
+  		try {
+  			mapReduceDriver.runTest(false);
+  		} catch (IOException | FormatFlagsConversionMismatchException e) {
+  			fail();
+  		}
+
+  	}
+  }
+  ```
+
+  You also need the following text files:
+
+  _mapInput:
+  ```bash
+  The cake is a lie.
+  The cake is truth.
+  ```
+
+  _mapOutput:
+  ```bash
+  The, 2
+  a, 1
+  cake, 2
+  is, 2
+  lie., 1
+  truth., 1
+  ```
+
+Hadoop will create many MyMapper instances and pass one line of _mapInput into the map method of each MyMapper instance.
+
+For each map call many words will be returned and each "key" with all associated values passed into a reduce method call on a MyReducer instance.
+
+Tracing it through the Hadoop inputs/outputs:
+
+Multiple calls to map are made at the same time:
+
+  * "The cake is a lie" -> map method call 1 -> "The", "cake", "is", "a", "lie"
+  * "The cake is truth" -> map method call 2 -> "The", "cake", "is", "truth"
+
+Multiple calls to reduce are made at the same time:
+
+  * "cake","cake" -> reduce method call 1 -> cake, 2
+  * "The", "The" -> reduce method call 2 -> The, 2
+  * "is", "is" -> reduce method call 3 -> is, 2
+  * "a" -> reduce method call 4 -> a, 1
+  * "lie" -> reduce method call 5 -> lie, 1
+  * "truth" -> reduce method call 6 -> truth, 1
