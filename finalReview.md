@@ -24,7 +24,34 @@ If you are caught using other materials other than the book you will get a 0 on 
 
 The final is comprehensive and all content from lecture, readings, quizes, and homework can be on the final.
 
-The syllabus has an updated list of covered content.
+The syllabus has an updated list of covered content which includes:
+
+* classes
+* objects
+* instance variables
+* class variables
+* local variables
+* instance methods
+* class methods
+* input, output - Scanner, System.out
+* strings
+* array lists
+* decisions - if, if ... else, switch
+* while loops
+* for loops
+* hash maps
+* class inheritance
+* overloading methods and constructors
+* overriding methods
+* super - super.method(), super()
+* Object class (The cosmic superclass)
+* interface inheritance
+* interfaces - using, working with interface variables
+* Comparable interface
+* Reading files - Scanner, Files.readAllLines(...)
+* Writing files - PrintWriter, Files.write(...)
+* Exceptions
+* try...catch...finally...
 
 The following topics may be in the multiple choice section but will NOT be in the coding/UML section of the exam:
 
