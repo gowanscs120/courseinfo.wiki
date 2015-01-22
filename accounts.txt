@@ -1,4 +1,0 @@
-1 checking1 1000 0.25
-1 checking2 500 0.40
-2 savings1 200 0.035
-2 savings2 500 0.03
