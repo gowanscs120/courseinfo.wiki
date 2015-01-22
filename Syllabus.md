@@ -53,25 +53,25 @@ All grades will be determined numerically and will result in a letter grade with
 
 ### Late Assignments (Homework Only)
 
-Assignments will be covered in class as time allows.
-As such, assignment should be turned in on time.
-To accommodate special circumstances you are provided 8 "banked" late days for the entire semester.
-You can spend these late as you see fit, but YOU MUST INCLUDE THAT YOU WANT TO USE YOUR LATE DAYS IN THE COMMENTS OF ASSINGMENT SUBMISSION.
-Any late days remaining unused at the end of the semester be divided by 4 and added as a percentile to your final grade.
-An assignment is considered 1 day late up to 24 hours after the due date, 2 days late up to 48 hours after the due date, etc.
-**Once all late days are used up no assignments will be accepted late.**
-**Late Days cannot be used to extend homework turnins past the last day of instruction (Saturday, May 9th).**
+* Assignments will be covered in class as time allows.
+* As such, assignment should be turned in on time.
+* To accommodate special circumstances you are provided 8 "banked" late days for the entire semester.
+* You can spend these late as you see fit, but YOU MUST INCLUDE THAT YOU WANT TO USE YOUR LATE DAYS IN THE COMMENTS OF ASSINGMENT SUBMISSION.
+* Any late days remaining unused at the end of the semester be divided by 4 and added as a percentile to your final grade.
+* An assignment is considered 1 day late up to 24 hours after the due date, 2 days late up to 48 hours after the due date, etc.
+* **Once all late days are used up no assignments will be accepted late.**
+* **Late Days cannot be used to extend homework turnins past the last day of instruction (Saturday, May 9th).**
 
 Example 1 (**Make sure this doesn't happen to you**):
-  * Student X turns in the first assignment 3 days late and includes the request to use 3 late days on the submission. (No penalty, 5 days remaining)
-  * Student X turns in the fourth assignment 5 days late and includes the request to use 5 late days on the submission. (No penalty, 0 days remaining)
-  * Student X turns in the sixth assignment 1 day late. (Assgnment not accepted because no late days remaining, 0 points)
-  * Student X gets no percentile added to the final grade and missing an entire homework assignment will drastically reduce the final grade.
+1.  Student X turns in the first assignment 3 days late and includes the request to use 3 late days on the submission. (No penalty, 5 days remaining)
+1.  Student X turns in the fourth assignment 5 days late and includes the request to use 5 late days on the submission. (No penalty, 0 days remaining)
+1.  Student X turns in the sixth assignment 1 day late. (Assgnment not accepted because no late days remaining, 0 points)
+1.  Student X gets no percentile added to the final grade and missing an entire homework assignment will drastically reduce the final grade.
 
 Example 2:
-  * Student Y turns in the first assignment 3 days late and includes the request to use 3 late days on the submission. (No penalty, 5 days remaining)
-  * Student Y turns in the second assignment 1 day late and includes the request to use 1 late day on the submission. (No penalty, 4 days remaining)
-  * Student X gets 1% boost to final grade. (4 "banked" days remaining / 4 = 1)
+1.  Student Y turns in the first assignment 3 days late and includes the request to use 3 late days on the submission. (No penalty, 5 days remaining)
+1.  Student Y turns in the second assignment 1 day late and includes the request to use 1 late day on the submission. (No penalty, 4 days remaining)
+1.  Student X gets 1% added to final grade. (4 "banked" days remaining / 4 = 1)
 
 ## Course Schedule (Tentative)
 
