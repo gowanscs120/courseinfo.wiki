@@ -1,23 +1,24 @@
 # CS 120 - Java Programming
 
 ## Basic Information
+
 * Instructor: Arnold David Gowans Jr.
 
-* Office Hours: Thursday 11:00 - 1:00
+* Office Hours: Thursday 3:00 - 4:30
 
-* Office Location: CS Lab - H245 (Back Room)
+* Office Hours Location: CS Lab - H245 (Back Room by Study Room, knock on door)
 
 * E-mail: gowans@sbcc.edu
 
-* Lecture Location: H 241
+* Lecture Location: PS 128
 
-* Lecture Time: Thursday, 3:00 - 5:05
+* Lab Location: H 245
+
+* Lecture Time: Thursday, 5:00 - 7:05
 
 * Tuesday Lab Hours: 12:45 - 3:35 with Strenn
 
-* Thursday Lab Hours: 5:15 - 8:05 with Gowans
-
-* Lab Location: H 245
+* Thursday Lab Hours: 7:05 - 10:00 with Gowans
 
 ## Introduction
 
@@ -35,11 +36,12 @@ Specific Student Learning Outcomes are listed in the course schedule.
 ## Grading Breakdown
 
 The course work will consist of:
-* 60% Homework
+* 35% Homework
+* 10% Labs
 * 10% Weekly Quizes
 * 5% In-Class Assignments
-* 10% Midterm
-* 15% Final
+* 15% Midterm
+* 25% Final
 
 All grades will be determined numerically and will result in a letter grade with a standard breakdown of:
 * A = 90% - 100%
@@ -51,40 +53,46 @@ All grades will be determined numerically and will result in a letter grade with
 
 ### Late Assignments (Homework Only)
 
-You will be given 8 late days for the semester to spend as you see fit.
-
-For example, you could turn in one assignment 8 days late without penalty OR you could turn 8 assignments in 1 day late.
-
+Assignments will be covered in class as time allows.
+As such, assignment should be turned in on time.
+To accommodate special circumstances you are provided 8 "banked" late days for the entire semester.
+You can spend these late as you see fit, but YOU MUST INCLUDE THAT YOU WANT TO USE YOUR LATE DAYS IN THE COMMENTS OF ASSINGMENT SUBMISSION.
+Any late days remaining unused at the end of the semester be divided by 4 and added as a percentile to your final grade.
 An assignment is considered 1 day late up to 24 hours after the due date, 2 days late up to 48 hours after the due date, etc.
-
-At the end of the semester any unused late days will be mulitplied by 0.25, rounded down, and added to your final grade as a percentage.
-
-For example, if you have 8 late days remaining at the end of the semester you will get a 2% bump to your final grade.
-
 **Once all late days are used up no assignments will be accepted late.**
+**Late Days cannot be used to extend homework turnins past the last day of instruction (Saturday, May 9th).**
 
-**Late Days cannot be used to extend homework turnins past the last day of instruction (Saturday, December 6th).**
+Example 1 (**Make sure this doesn't happen to you**):
+  * Student X turns in the first assignment 3 days late and includes the request to use 3 late days on the submission. (No penalty, 5 days remaining)
+  * Student X turns in the fourth assignment 5 days late and includes the request to use 5 late days on the submission. (No penalty, 0 days remaining)
+  * Student X turns in the sixth assignment 1 day late. (Assgnment not accepted because no late days remaining, 0 points)
+  * Student X gets no percentile added to the final grade and missing an entire homework assignment will drastically reduce the final grade.
+
+Example 2:
+  * Student Y turns in the first assignment 3 days late and includes the request to use 3 late days on the submission. (No penalty, 5 days remaining)
+  * Student Y turns in the second assignment 1 day late and includes the request to use 1 late day on the submission. (No penalty, 4 days remaining)
+  * Student X gets 1% boost to final grade. (4 "banked" days remaining / 4 = 1)
 
 ## Course Schedule (Tentative)
 
-| Week | Topic                                  | Required Reading      | Date of Lecture |
-|:----:|:-----:                                 |:----------------:     |:---------------:|
-| 1    | Introduction                           | 1.3 - 1.6, 2.1 - 2.8  | 8/28
-| 2    | Implementing Classes                   | 3 - All               | 9/4
-| 3    | Implementing Classes                   | 3 - All               | 9/11
-| 4    | Input, Output, String Basics, Lists    | 4.1.2, 4.3, 4.5, 7.7 - 7.7.4 | 9/18
-| 5    | Decisions, while loops                 | 5.1 - 5.4, 5.7, 6.1   | 9/25
-| 6    | for Loops, Hash Maps                   | 6.3, online           | 10/2
-| 7    | Review                                 | Online                | 10/9
-| 8    | MIDTERM                                | 8 - All               | 10/16
-| 9    | Designing Classes, Inheritance         | 9.1 - 9.5             | 10/23
-| 10   | Inheritance                             |  9.1 - 9.5           | 10/30
-| 11   | Interfaces   | 10.1 -10.5              | 11/6
-| 12   | Input/Output and Exception Handling     | 11 - All              | 11/13
-| 13   | Junit/Regex/Gradle/Big-O/Continuous Integration     | Online              | 11/20
-| 14   | No Lecture                       | No Reading                | 11/27 (Thanksgiving - no lecture)
-| 15   | Git, Hadoop Final Review         | Online                | 12/4
-| 16   | FINAL                                  | NA                    | 12/11 - At Class Time
+| Week | Topic                                  | Required Reading      |
+|:----:|:-----:                                 |:----------------:     |
+| 1    | Introduction                           | Chapter 1             |
+| 2    | Using Objects                          | Chapter 2             |
+| 3    | Implementing Classes                   | Chapter 3             |
+| 4    | Fundamental Data Types                 | Chapter 4             |
+| 5    | Decisions                              | Chapter 5             |
+| 6    | Loops                                  | Chapter 6             |
+| 7    | Array and Array Lists                  | Chapter 7             |
+| 8    | MIDTERM                                | Review                |
+| 9    | Designing Classes, Inheritance         | Chapter 8             |
+| 10   | Inheritance                            | Chapter 9             |
+| 11   | Interfaces                             | Chapter 10            |
+| 12   | Input/Output and Exception Handling    | Chapter 11            |
+| 13   | Hash Maps                              | TBD                   |
+| 14   | Miscellaneous Topics                   | TBD                   |
+| 15   | Miscellaneous Topics                   | TBD                   |
+| 16   | FINAL                                  | Review                |
 
 ## Cheating
 
@@ -105,9 +113,7 @@ This course utilizes [Jplag](http://jplag.ipd.kit.edu/), Java software that will
 * Book: [Big Java, Objects First, 5th Edition](http://www.wiley.com/WileyCDA/WileyTitle/productCd-EHEP002512.html).
 Please use any LEGAL means possible to reduce the cost of the text, but the text is REQUIRED and will be necessary to be successful in the course.
 * Eclipse IDE for Java Developers: https://www.eclipse.org/
-  * Click Download Button
-  * Click Your operating system to the right of "Eclipse IDE for Java Developers"
-  * Click Green download arrow
+
 
 ## DSPS Exam Proctoring
 
