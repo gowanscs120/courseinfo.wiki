@@ -50,6 +50,29 @@ All grades will be determined numerically and will result in a letter grade with
 * D = 60% - 69%
 * F = 0% - 59%
 
+### Homework
+
+There will be approximately 8 homework assignments for the semester. Assignments at the beginning of the semester will be worth significantly more (~10x) than assignments at the beginning of the semester due to complexity and difficulty. You will want consider this when contemplating the usage of late days (see below).
+
+### Labs
+
+Labs are required during the lab period. Labs will include assignments that are due at the end of the lab period. These assignments will include learning development tools like eclipse, debugging, java docs. Additionally, more complex programming assignments will be walked through, in order to help you with homeworks. Occassionally, a lab period may be used to provide you extra help with the homework. Labs are graded.
+
+### Weekly Quizes
+
+Quizes will be given due each week in Moodle. These quizes are to test your knowledge of the reading. These quizes will be timed and you have two chances at each quiz. The second attempt must be done within an hour after the first attempt. If you have problem with a question you can flag it in moodle so I can give more meaningful feedback on the quiz question than the default feedback.
+
+### In-Class Assignments
+
+There will be several in-class group exercises. These cannot be made up.
+
+### Midterm
+
+The midterm is for you. It gives you a feel for the structure of my exams and provides you feedback on your current knowledge. Midterms will be graded and returned to you.
+
+### Final
+
+The final is evaluative and will not be returned.
 
 ### Late Assignments (Homework Only)
 
