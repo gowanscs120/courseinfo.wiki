@@ -81,4 +81,4 @@ Submit your assignment to moodle.
 * Click on the CS - 120 link.
 * This is your gateway to the class and where all your assignments will be submitted.
 **BECOME FAMILIAR WITH IT!**
-* Click on Homework 1, and use the submission area to upload your zipped project and submit your assignment.
+* Click on lab 1, and use the submission area to upload your zipped project and submit your assignment.
