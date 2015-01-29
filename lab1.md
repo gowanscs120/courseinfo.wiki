@@ -16,7 +16,6 @@ Pick a computer and login using your pipeline credentials. If you have any probl
 
 ## Eclipse
 
-
 ### Create and run an Application
 1. Start eclipse. Double-click the purple globe icon with the label cs120 under it.
 1. Create a new Java Project. Click File -> New -> Java Project.
