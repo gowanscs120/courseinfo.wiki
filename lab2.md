@@ -69,3 +69,27 @@
   ```
 
 1. Run the application.
+
+## Assignment
+
+Change the code inside the `paintComponent` method of your `CarComponent` class to draw a car.
+
+I have provided the example code to show you how to change color, draw a line, draw a rectangle, and draw an ellipse.
+
+## Hints
+
+Mouse over method names in eclipse to get a description of how to use the method.
+
+Google java api for each class name to figure out what methods are available and figure out related classes.
+
+## Notes
+
+Notice how you call the same method `draw` on the `Graphics` object called `g2` and yet we pass different kinds of shapes to it.
+
+## Debugger
+
+Play with the debugger. Set a breakpoint in your main method on instantiation of your CarComponent object and use the step into button instead of the step over method.
+
+## Turn-in
+
+Use the export and turn-in method from lab 1 to submit your assignment when you are done playing around.
