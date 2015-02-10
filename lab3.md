@@ -58,6 +58,7 @@ Supply a CarTester class that tests all methods.
 1. Try stepping into your methods.
 1. Try step return out of your methods.
 1. Try step over on your various method calls on your two different `Car` objects and watch their instance variables change.
+1. If you're still stuck using the debugger here are some reference tutorials: [eclipse debugger tutorial.](http://eclipsetutorial.sourceforge.net/debugger.html)
 
 ## Turn-in
 
