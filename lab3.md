@@ -62,4 +62,4 @@ Supply a CarTester class that tests all methods.
 
 ## Turn-in
 
-Use the export and turn-in method from lab 1 to submit your assignment when you are done playing around.
+Use the export and turn-in method from lab 1 to submit your assignment when you are done playing around. You must export an image of your UML and drop it in the root of your project folder before archiving your project, by right clicking your UML diagram and selecting export JPEG.
