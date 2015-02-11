@@ -29,7 +29,7 @@ We discussed how to represent `public behaviors` with a plus sign.
 
 Collectively all public aspects of a `class` make up the `Public Interface` of the class.
 
-You will notices that `constructors`, `setters`, and `getters` are not represented in the UML class diagram.
+You will notice that `constructors`, `setters`, and `getters` are not represented in the UML class diagram.
 
 We then walked through how to convert the UML into code.
 
@@ -74,7 +74,7 @@ We talked about "special" `setter` and `getter` methods.
 
 `Setters` allow "users" of your classes to change the value of an instance variable while `getters` allow "users" to get the value of an instance variable.
 
-The standard nomenclature is set{instance varaible} and get{instance variable}.
+The standard naming mechanism in java is set{instance varaible} and get{instance variable}.
 
 Examples: `setAmountOfFuelInTank` and `getAmountOfFuelInTank`.
 
@@ -93,20 +93,10 @@ public class CarTester {
 
   public static void main(String[] args) {
 
-    new String();
-    new String("David");
-
     Car myCar = new Car();
     myCar.setAmountOfFuelInTank(20);
     System.out.println("Expected Value = 20, Actual Value = "
         + myCar.getAmountOfFuelInTank());
-
-    myCar.accelerate();
-
-    String myName = new String("David");
-
-    // Car yourCar = new Car();
-    // yourCar.addFuel(5.0);
   }
 
 }
@@ -151,7 +141,7 @@ public class BankAccount {
 
 Finally, we briefly talked about the `this` keyword.
 
-When a call a method on an object, the `this` keyword refers to a temporary local variable that is a reference to the object on which the method is called.
+When you call a method on an object, the `this` keyword refers to a temporary local variable that is a reference to the object on which the method is called.
 
 Example:
 
