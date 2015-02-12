@@ -102,22 +102,21 @@ Example 2:
 
 | Week | Topic                                  | Required Reading      |
 |:----:|:-----:                                 |:----------------:     |
-| 1    | Introduction                           | Chapter 1             |
-| 2    | Using Objects                          | Chapter 2             |
-| 3    | Implementing Classes                   | Chapter 3             |
-| 4    | Fundamental Data Types                 | Chapter 4             |
-| 5    | Decisions                              | Chapter 5             |
+| 2    | Introduction                           | Chapter 1             |
+| 3    | Using Objects                          | Chapter 2             |
+| 4    | Implementing Classes                   | Chapter 3             |
+| 5    | Fundamental Data Types & Decisions     | Chapter 4 & 5         |
 | 6    | Loops                                  | Chapter 6             |
-| 7    | Array and Array Lists                  | Chapter 7             |
-| 8    | MIDTERM                                | Review                |
+| 7    | Array, Array Lists, Hash Maps          | Chapter 7 & Online    |
+| 8    | MIDTERM                                | None                  |
 | 9    | Designing Classes, Inheritance         | Chapter 8             |
 | 10   | Inheritance                            | Chapter 9             |
 | 11   | Interfaces                             | Chapter 10            |
 | 12   | Input/Output and Exception Handling    | Chapter 11            |
-| 13   | Hash Maps                              | TBD                   |
+| 13   | Miscellaneous Topics                   | TBD                   |
 | 14   | Miscellaneous Topics                   | TBD                   |
 | 15   | Miscellaneous Topics                   | TBD                   |
-| 16   | FINAL                                  | Review                |
+| 16   | FINAL (May 14th, 5:00 PM)              | Review                |
 
 ## Cheating
 
