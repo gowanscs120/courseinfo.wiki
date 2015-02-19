@@ -1,4 +1,4 @@
-package edu.sbcc.hw5;
+package edu.sbcc.lab5;
 
 import static org.junit.Assert.assertEquals;
 

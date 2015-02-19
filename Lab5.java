@@ -1,4 +1,4 @@
-package edu.sbcc.hw5;
+package edu.sbcc.lab5;
 
 public class Lab5 {
 

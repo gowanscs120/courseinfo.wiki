@@ -37,7 +37,7 @@ Key Concepts:
 
 Lab5.java
 ```java
-package edu.sbcc.hw5;
+package edu.sbcc.lab5;
 
 public class Lab5 {
 
@@ -121,7 +121,7 @@ public class Lab5 {
 
 Lab5Tests.java
 ```java
-package edu.sbcc.hw5;
+package edu.sbcc.lab5;
 
 import static org.junit.Assert.assertEquals;
 
