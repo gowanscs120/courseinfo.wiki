@@ -282,7 +282,7 @@ public class Homework4Tests {
 
 	@BeforeClass
 	public static void setUpBeforeClass() throws Exception {
-		homework4 = new Homework4(); TODO
+		homework4 = new Homework4();
 		cardCodes = new HashMap<String, String>();
 		populateCardCodes();
 		score = 0;
