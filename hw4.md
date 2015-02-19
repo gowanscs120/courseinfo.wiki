@@ -38,7 +38,7 @@ Key Concepts:
 
 Homework4.java
 ```java
-package edu.sbcc.hw5;
+package edu.sbcc.hw4;
 
 public class Homework4 {
 
@@ -243,7 +243,7 @@ public class Homework4 {
 
 Homework4Tests.java
 ```java
-package edu.sbcc.hw5;
+package edu.sbcc.hw4;
 
 import static org.junit.Assert.assertEquals;
 
