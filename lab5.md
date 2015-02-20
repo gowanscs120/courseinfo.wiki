@@ -52,7 +52,7 @@ public class Lab5 {
    * @param number3
    *            the third number
    *
-   * @return the second largest number
+   * @return the largest number
    */
   public int findLargestNumber(int number1, int number2, int number3) {
     // TODO
