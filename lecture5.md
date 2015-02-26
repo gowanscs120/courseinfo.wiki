@@ -202,6 +202,21 @@ if (firstName.equals(secondName)) {
 }
 ```
 
+`equals` and `equalsIgnoreCase` return true or false.
+
+`compareTo` returns an int value and does the lexicographic comparison of two strings.  Think alphabetically. Just be aware that lower case 'a' is differnt than upper case 'A'.
+
+Example:
+```java
+if ("Gowans".compareTo("Knuth") > 0) {
+  System.out.println("Gowans comes after Knuth alphabetically.")
+} else if ("Gowans".compareTo("Knuth") < 0) {
+  System.out.println("Gowans comes before Knuth alphabetically.")
+} else {
+  System.out.println("Gowans is the same as Knuth.");
+}
+```
+
 ## Lecture Slides
 
 ![slide1](cs120lecture5.001.png)
