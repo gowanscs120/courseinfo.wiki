@@ -1,0 +1,64 @@
+package edu.sbcc.lab6;
+
+public class Lab6 {
+
+	/**
+	 * Implement a method that given an integer value n calculates all squares
+	 * less than n. Return the values in an array in ascending order.
+	 * 
+	 * @param n
+	 *            an integer value
+	 * @return an array of all the squares less than n in ascending order
+	 */
+	public int[] calculateSquares(int n) {
+		return null;
+	}
+
+	/**
+	 * Implement a method that given an integer value n calculates all numbers
+	 * that are divisible by 10 and less than n. Return the values in an array
+	 * in descending order.
+	 * 
+	 * @param n
+	 *            an integer value
+	 * @return an array of all the numbers less than n and are divisible by 10
+	 *         in descending order
+	 */
+	public int[] calculatePostiveTens(int n) {
+		return null;
+	}
+
+	/**
+	 * Implement a method that given an integer value n calculates all powers of
+	 * two less than n. Return the values in an array in ascending order.
+	 * 
+	 * @param n
+	 *            an integer value
+	 * @return an array of all the powers of two less than n in ascending order
+	 */
+	public int[] calculatePowersOfTwo(int n) {
+		return null;
+	}
+
+	/**
+	 * Implement a method that sums all the integer values between 2 and 100
+	 * inclusive.
+	 * 
+	 * @return a sum of all the integers between 2 and 100 inclusive
+	 */
+	public int sumAllEvenNumbers() {
+		return 0;
+	}
+
+	/**
+	 * Implement a method that sums all the values in a given array that are
+	 * odd.
+	 * 
+	 * @param values
+	 *            a list of integer values
+	 * @return the sum of all the odd values
+	 */
+	public int sumAllOddNumbers(int[] values) {
+		return 0;
+	}
+}
