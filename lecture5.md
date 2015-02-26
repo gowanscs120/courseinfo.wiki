@@ -209,9 +209,9 @@ if (firstName.equals(secondName)) {
 Example:
 ```java
 if ("Gowans".compareTo("Knuth") > 0) {
-  System.out.println("Gowans comes after Knuth alphabetically.")
+  System.out.println("Gowans comes after Knuth alphabetically.");
 } else if ("Gowans".compareTo("Knuth") < 0) {
-  System.out.println("Gowans comes before Knuth alphabetically.")
+  System.out.println("Gowans comes before Knuth alphabetically.");
 } else {
   System.out.println("Gowans is the same as Knuth.");
 }
