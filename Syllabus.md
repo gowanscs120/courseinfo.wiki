@@ -106,7 +106,7 @@ Example 2:
 | 3    | Using Objects                          | Chapter 2             |
 | 4    | Implementing Classes                   | Chapter 3             |
 | 5    | Fundamental Data Types & Decisions     | Chapter 4 & 5         |
-| 6    | Loops                                  | Chapter 6             |
+| 6    | Loops, Arrays                          | Chapter 6, 7.1        |
 | 7    | Array, Array Lists, Hash Maps          | Chapter 7 & Online    |
 | 8    | MIDTERM                                | None                  |
 | 9    | Designing Classes, Inheritance         | Chapter 8             |
