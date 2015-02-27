@@ -65,8 +65,8 @@ public class Lab6Tests {
 	}
 
 	@Test
-	public void testSumAllEvenNumbers() {
-		int actualValue = lab6.sumAllEvenNumbers();
+	public void testSumAllNumbersBetweenTwoAndAHundred() {
+		int actualValue = lab6.sumAllNumbersBetweenTwoAndAHundred();
 		int expectedValue = 5049;
 		assertEquals(expectedValue, actualValue);
 	}

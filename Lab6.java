@@ -1,5 +1,6 @@
 package edu.sbcc.lab6;
 
+
 public class Lab6 {
 
 	/**
@@ -11,6 +12,9 @@ public class Lab6 {
 	 * @return an array of all the squares less than n in ascending order
 	 */
 	public int[] calculateSquares(int n) {
+		// 1. find out how big the array needs to be (loop)
+		// 2. make the array - int[] values = new int[size]
+		// 3. fill the array with values (value * value < n) (loop)
 		return null;
 	}
 
@@ -25,6 +29,13 @@ public class Lab6 {
 	 *         in descending order
 	 */
 	public int[] calculatePostiveTens(int n) {
+
+		// mod operator may be useful - %
+		// 5 % 2 gives you the int remainder of 1
+
+		// 1. find out how big the array needs to be (loop)
+		// 2. make the array - int[] values = new int[size]
+
 		return null;
 	}
 
@@ -37,6 +48,9 @@ public class Lab6 {
 	 * @return an array of all the powers of two less than n in ascending order
 	 */
 	public int[] calculatePowersOfTwo(int n) {
+		// 1. find out how big the array needs to be (loop)
+		// 2. create array
+		// 3. fill array with Math.pow(2,counter) < n
 		return null;
 	}
 
@@ -46,7 +60,8 @@ public class Lab6 {
 	 * 
 	 * @return a sum of all the integers between 2 and 100 inclusive
 	 */
-	public int sumAllEvenNumbers() {
+	public int sumAllNumbersBetweenTwoAndAHundred() {
+		// think for loop
 		return 0;
 	}
 
@@ -59,6 +74,8 @@ public class Lab6 {
 	 * @return the sum of all the odd values
 	 */
 	public int sumAllOddNumbers(int[] values) {
+		// think for loop - iterate over array
+		// mod operator may be helpful
 		return 0;
 	}
 }
