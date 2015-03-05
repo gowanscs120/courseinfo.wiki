@@ -347,7 +347,7 @@ public class AddressBookTests {
   public void testAddCustomField() {
     Contact contact1 = new Contact("David", "Gowans", "911",
         "gowans@sbcc.edu");
-    contact1.getCustomFields().put("note", "remember to call John at 3");
+    contact1.addCustomField("note", "remember to call John at 3");
     assertEquals(contact1AsString + "\nnote: remember to call John at 3",
         contact1.toString());
 
