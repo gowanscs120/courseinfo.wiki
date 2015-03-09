@@ -111,9 +111,9 @@ Example 2:
 | 8    | MIDTERM                                | None                  |
 | 9    | Designing Classes, Inheritance         | Chapter 8             |
 | 10   | Inheritance                            | Chapter 9             |
-| 11   | Interfaces                             | Chapter 10            |
-| 12   | Input/Output and Exception Handling    | Chapter 11            |
-| 13   | Miscellaneous Topics                   | TBD                   |
+| 11   | Spring Break                           | None                  |
+| 12   | Interfaces                             | Chapter 10            |
+| 13   | Input/Output and Exception Handling    | Chapter 11            |
 | 14   | Miscellaneous Topics                   | TBD                   |
 | 15   | Miscellaneous Topics                   | TBD                   |
 | 16   | FINAL (May 14th, 5:00 PM)              | Review                |
