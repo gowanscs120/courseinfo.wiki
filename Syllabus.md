@@ -52,7 +52,7 @@ All grades will be determined numerically and will result in a letter grade with
 
 ### Homework
 
-There will be approximately 8 homework assignments for the semester. Assignments at the beginning of the semester will be worth significantly more (~10x) than assignments at the beginning of the semester due to complexity and difficulty. You will want consider this when contemplating the usage of late days (see below).
+There will be approximately 8 homework assignments for the semester. Assignments at the end of the semester will be worth significantly more (~10x) than assignments at the beginning of the semester due to complexity and difficulty. You will want consider this when contemplating the usage of late days (see below).
 
 ### Labs
 
