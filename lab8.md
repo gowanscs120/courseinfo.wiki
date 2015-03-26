@@ -29,7 +29,7 @@
 1. If you are struggling getting started:
   1. Start with a card class
   1. Next do a Deck class
-  1. Next do a Hand class (that can represent a dealer or a player)
+  1. Next do a Hand class (that can represent a dealer or a player current hand)
   1. Finally write your application class
 
 ## Turn-in
