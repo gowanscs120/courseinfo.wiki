@@ -60,7 +60,7 @@ Labs are required during the lab period. Labs will include assignments that are 
 
 ### Weekly Quizes
 
-Quizes will be given due each week in Moodle. These quizes are to test your knowledge of the reading. These quizes will be timed and you have two chances at each quiz. The second attempt must be done within an hour after the first attempt. If you have problem with a question you can flag it in moodle so I can give more meaningful feedback on the quiz question than the default feedback.
+Quizes will be given due each week in Moodle. These quizes are to test your knowledge of the reading. These quizes will be timed and you have two chances at each quiz. The second attempt must be done an hour after the first attempt. If you have problem with a question you can flag it in moodle so I can give more meaningful feedback on the quiz question than the default feedback.
 
 ### In-Class Assignments
 
