@@ -162,6 +162,19 @@ e) None of the above.
 
 ** The correct answer is d. **
 
+1. The main point of this question was to check your basic knowledge of while loops in java.
+1. We initialize the `count = 14`.
+1. We evaluate the while condition: Is `14 >= 6`? YES, so we execute the block.
+1. We print out `14` without a new line character.
+1. We decrement our counter by 3: `counter = 11`.
+1. We evaluate the while condition: Is `11 >= 6`? YES, so we execute the block.
+1. We print out `11` without a new line character. Our console now looks like: "1411" and we can cancel out choices a and b, leaving c,d, or f.
+1. We decrement our count by 3: `counter = 8`.
+1. We evaluate the while condition: Is `8 >= 6`? YES, so we execute the block.
+1. We print out `8` without a new line character. Our console now looks like: "14118". We can't cancel out any more choices at this point.
+1. We decrement our count by 3: `counter = 5`.
+1. We evaluate the while condition: Is `5 >- 6`? NO, se we fall out of the loop and the final answer is d.
+
 ## Question 5
 
 What is the output of the following code snippet:
@@ -183,6 +196,23 @@ d) 282623
 e) None of the above.
 
 ** The correct answer is e. **
+
+1. The main point of this question was to check your basic knowledge of a for loop in java.
+1. We initialize `i = 28`.
+1. We evaluate the loop condition: Is `28 > 19`? YES, so we execute the block.
+1. We print out 28 without the newline character.
+1. We decrement i by 2: `i = 26`.
+1. We evaluate the loop condition: Is `26 > 19`? YES, so we execute the block.
+1. We print out 26 without the newline character. Our output console now looks like: "2826". We can't cancel out any answers.
+1. We decrement i by 2: `i = 24`.
+1. We evaluate the loop condition: Is `24 > 19`? YES, so we execute the block.
+1. We print out 24 without the newline character. Our output console now looks like: "282624". We can cancel out answer c, leaving a, b, d, or e.
+1. We decrement i by 2: `i = 22`.
+1. We evaluate the loop condition: Is `22 > 19`? YES, so we execute the block.
+1. We print out 22 without the newline character. Our output console now looks like: "28262422". We can cancel out a and d, leaving b or e.
+1. We decrement i by 2: `i = 20`.
+1. We evaluate the loop condition: Is `20 > 19`? YES, so we execute the block.
+1. We print out 20 without the newline character. Our output console now looks like: "2826242220". We can cancel out b, leaving only e as the answer.
 
 ## Question 6
 
@@ -209,11 +239,43 @@ e) None of the above.
 
 ** The correct answer is e. **
 
+1. The main point of this question is to see if you understand the fundamentals of accessing a `HashMap` in java.
+1. First we instantiate an instance of `HashMap` that has a `String` as a key, and an `Integer` as a value.
+1. We assign the object to `ngramFrequencies`.
+1. We put the **key** "cat" into the `HashMap` with the **value** 3.
+1. We put the **key** "ape" into the `HashMap` with the **value** 4.
+1. We put the **key** "dog" into the `HashMap` with the **value** 1.
+1. We put the **key** "bat" into the `HashMap` with the **value** 5.
+1. We next get the **value** associated with the **key** "bat" which would be 5.
+1. We then add that to the `String` "Frequency: ", giving us the `String` "Frequency: 5".
+1. We print out "Frequency: 5" to the console. There is no option, so e must be the correct answer.
+
 ## Question 7
 
 Given the following definition of class Car:
 
 ```java
+public class Car {
+	public Car(int fuel) {
+		this.fuel = fuel;
+	}
+
+	public void accelerate(int amount) {
+		if (fuel - amount > 0) {
+			fuel -= amount;
+		}
+	}
+
+	public int getFuel() {
+		return fuel;
+	}
+
+	public String toString() {
+		return "Fuel left: " + fuel;
+	}
+
+	private int fuel;
+}
 ```
 
 What is the output of the following code snippet:
@@ -241,6 +303,26 @@ d) [Fuel left: 95, Fuel left: 975, Fuel left: 10]
 e) None of the above.
 
 ** The correct answer is b. **
+
+1. The point of this question is to test your knowledge of using objects in an `ArrayList`.
+1. First we instantiate an instance of `ArrayList` of `Car`s.
+1. We assign this object to the variable `cars`.
+1. We add a new instance of `Car` passing `10` to its constructor which sets its instance variable fuel to `10`.
+1. We add a new instance of `Car` passing `1000` to its constructor which sets its instance variable fuel to `1000`.
+1. We add a new instance of `Car` passing `100` to its constructor which sets its instance variable fuel to `100`.
+1. We create a new variable `amount` and assign the value `5` to it.
+1. For each `Car` instance in `cars` we call the `accelerate` method on that `Car` instance.
+1. The first iteration we are calling `accelerate` on the `Car` instance (first in the list) with `fuel = 10` and passing the method the value `5`.
+1. We evaluate the `if` statement which asks if the `10 - 5 > 0` then subtract `5` from the fuel. Therefore, `fuel = 5` for the first car.
+1. Next we multiply `amount * 5 = 5 * 5 = 25` and assign the result back to `amount`, giving us `amount = 25`.
+1. The second iteration we are calling `accelerate` on the `Car` instance (second in the list) with `fuel = 1000` and passing the method the value `25`.
+1. We evaluate the `if` statement which asks if the `1000 - 25 > 0` then subtract `25` from the fuel. Therefore, `fuel = 975` for the second car.
+1. Next we multiply `amount * 5 = 25 * 5 = 125` and assign the result back to `amount`, giving us `amount = 125`.
+1. The final iteration we are calling `accelerate` on the `Car` instance (third in the list) with `fuel = 100` and passing the method the value `125`.
+1. We evaluate the `if` statement which asks if the `100 - 125 > 0` then subtract `25` from the fuel. Therefore, `fuel = 100` because the `if` condition evaluates to false.
+1. Next we multiply `amount * 5 = 125 * 5 = 625` and assign the result back to `amount`, giving us `amount = 625`.
+1. We fall out of the loop and print the list of cars to the console: "[Fuel left: 5, Fuel left: 975, Fuel left: 100]" which is answer b.
+
 
 ## Question 8
 
@@ -287,6 +369,16 @@ e) None of the above.
 
 ** The correct answer is c. **
 
+1. The point of this question is to test your knowledge of using objects in an `ArrayList`.
+1. First we instantiate an instance of `ArrayList` of `Contact`s.
+1. We assign this object to the variable `famousComputerScientists`.
+1. We add a new instance of `Contact` passing "Richard" and "Helm" to its constructor which sets its instance variable `firstName` to "Richard" and `lastName` to "Helm".
+1. We add a new instance of `Contact` passing "Donald" and "Knuth" to its constructor which sets its instance variable `firstName` to "Donald" and `lastName` to "Knuth".
+1. For each instance of `Contact` in the list of `Contact`s we do a printout.
+1. The first iteration we get the `lastName` add a ", " and get the `firstName` and add a ";" giving us: "Helm, Richard;" which we print out to the console without a newline character. This cancels out answer a, b, d leaving c and e.
+1. The second iteration we get the `lastName` add a ", " and get the `firstName` and add a ";" giving us: "Knuth, Donald;" which we print out to the console without a new line character.
+1. Our console now looks like: "Helm, Richard;Knuth, Donald;" which is answer c.
+
 ## Question 9
 
 Given the definition of class Contact from problem 8 what is the output of the following code snippet:
@@ -308,6 +400,11 @@ d) First Name: Knuth, Last Name: Donald
 e) None of the above.
 
 ** The correct answer is e. **
+
+1. The point of this question was to check your understanding of calling methods on instance objects.
+1. First we instantiate an instance of `Contact` passing "Bruce" and "Lee" to its constructor. This sets the instance variables `firstName` to "Bruce" and `lastName` to "Lee".
+1. We assign this object to the variable `yetAnotherContact`.
+1. We then call the `getFirstName` method on the `Contact` class which would cause a compile error. ** We must call the instance method on an instance object, in this case `yetAnotherContact`. Therefore the correct answer is e, None of the above.
 
 ## Question 10
 
@@ -354,6 +451,17 @@ e) None of the above.
 
 ** The correct answer is d. **
 
+1. This was intended to be a gimmie for those of you who studied the sample midterm. This was straight from the sample midterm, and was intended to test your ability to follow the logic instantiating instance objects and calling methods on those objects.
+1. First we instantiated an instance of `BankAccount` with a balance of 100 and assigned the object to `savings`.
+1. We deposited `25.00` to `savings`, thus the `savings` object has a balance of `125.00`.
+1. We next created an instance object called `checking` with a balance of `125.00`.
+1. We deposited `75.00` to `savings`, thus the `savings` object has a balance of `200.00`.
+1. We next created an instance object called `moneyMarket` with a balance of `200.00`.
+1. We deposited `225.00` to `moneyMarket`, thus the `moneyMarket` object has a balance of `425.00`.
+1. We next created an instance object called `retirement` with a balance of `125.00`.
+1. We deposited `50.00` to `retirement`, thus the `retirement` object has a balance of `175.00`.
+1. Finally we printed out the balance of `retirement` which is `175.00`, answer d.
+
 ## Question 11
 
 Given the following definition of class Rectangle:
@@ -394,11 +502,17 @@ e) None of the above.
 
 ** The correct answer is e. **
 
+1. The point of this question was to check your understanding of constructors, specifically the **default** constructor. If we create a class with no constructor defined, Java automatically generates a **defalut** no argument constructor for us. As soon as we define our own constructor in a class, this is no longer the case.
+1. Therefore since class `Rectangle` has a custom constructor defined, there is no constructor with no arguments.
+1. Finally, we are unable to do: `new Rectangle()` and the code will not compile, giving us answer e, None of the above.
+
 ## Question 12
 
 (15 points) An armstrong number is a number which equals the sum of each individual digit raised to the number of digits power. For example, 371 is an armstrong number because 3 * 3 * 3 + 7 * 7 * 7 + 1 * 1 * 1 = 371. Write a **method** that returns true if the given number (as a parameter) is an armstrong number, false otherwise. This method should be written for any arbitrary number.
 
 Answer:
+
+I was looking for your ability to create a method and do some logic with loops and `if` statements.
 
 ```java
 // 5 points - method structure
@@ -450,6 +564,8 @@ The runSimulator method should run a simulation of cars driving on the freeway s
 Each iteration should call the drive method of each car object on the freeway system. The argument passed to the drive method should be a random number between 1 and 5.
 
 Answer:
+
+I was looking at your ability to create a class with setters, getters, methods, instance variables. I was also testing your ability to do loops and decisions using a list. Point assignments are in the comments. I did give partial credit.
 
 ```java
 // 5 points class declaration, instance variable, constructor
