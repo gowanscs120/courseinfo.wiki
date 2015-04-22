@@ -80,7 +80,7 @@ d) 6.28
 
 e) None of the above.
 
-** The correct answer is e. **
+**The correct answer is e.**
 
 1. The main point of this question is to understand instance variables and local variables.
 1. First we instantiate an instance of Circle passing `5.0` to its constructor.
@@ -114,7 +114,7 @@ d) an,eb,ar,
 
 e) None of the above.
 
-** The correct answer is d. **
+**The correct answer is d.**
 
 1. The main point of this question is to test your basic string parsing knowledge.
 1. First we create a String object "January, February, March" and assign it to the variable `monthsString`.
@@ -160,7 +160,7 @@ d) 14118
 
 e) None of the above.
 
-** The correct answer is d. **
+**The correct answer is d.**
 
 1. The main point of this question was to check your basic knowledge of while loops in java.
 1. We initialize the `count = 14`.
@@ -195,7 +195,7 @@ d) 282623
 
 e) None of the above.
 
-** The correct answer is e. **
+**The correct answer is e.**
 
 1. The main point of this question was to check your basic knowledge of a for loop in java.
 1. We initialize `i = 28`.
@@ -237,7 +237,7 @@ d) Frequency: 4
 
 e) None of the above.
 
-** The correct answer is e. **
+**The correct answer is e.**
 
 1. The main point of this question is to see if you understand the fundamentals of accessing a `HashMap` in java.
 1. First we instantiate an instance of `HashMap` that has a `String` as a key, and an `Integer` as a value.
@@ -302,7 +302,7 @@ d) [Fuel left: 95, Fuel left: 975, Fuel left: 10]
 
 e) None of the above.
 
-** The correct answer is b. **
+**The correct answer is b.**
 
 1. The point of this question is to test your knowledge of using objects in an `ArrayList`.
 1. First we instantiate an instance of `ArrayList` of `Car`s.
@@ -367,7 +367,7 @@ d) Knuth, Donald;Helm, Richard;
 
 e) None of the above.
 
-** The correct answer is c. **
+**The correct answer is c.**
 
 1. The point of this question is to test your knowledge of using objects in an `ArrayList`.
 1. First we instantiate an instance of `ArrayList` of `Contact`s.
@@ -399,7 +399,7 @@ d) First Name: Knuth, Last Name: Donald
 
 e) None of the above.
 
-** The correct answer is e. **
+**The correct answer is e.**
 
 1. The point of this question was to check your understanding of calling methods on instance objects.
 1. First we instantiate an instance of `Contact` passing "Bruce" and "Lee" to its constructor. This sets the instance variables `firstName` to "Bruce" and `lastName` to "Lee".
@@ -449,7 +449,7 @@ d) Current Balance: 175.0
 
 e) None of the above.
 
-** The correct answer is d. **
+**The correct answer is d.**
 
 1. This was intended to be a gimmie for those of you who studied the sample midterm. This was straight from the sample midterm, and was intended to test your ability to follow the logic instantiating instance objects and calling methods on those objects.
 1. First we instantiated an instance of `BankAccount` with a balance of 100 and assigned the object to `savings`.
@@ -500,7 +500,7 @@ d) 10000
 
 e) None of the above.
 
-** The correct answer is e. **
+**The correct answer is e.**
 
 1. The point of this question was to check your understanding of constructors, specifically the **default** constructor. If we create a class with no constructor defined, Java automatically generates a **defalut** no argument constructor for us. As soon as we define our own constructor in a class, this is no longer the case.
 1. Therefore since class `Rectangle` has a custom constructor defined, there is no constructor with no arguments.
