@@ -25,7 +25,7 @@ d) -1,1,3,5,7,
 
 e) -1,1,3,5,7,9,11
 
-** The correct answer is a. **
+**The correct answer is a.**
 
 1. The loop starts at `i = -1`.
 1. The evaluation: Is `-1 <= 9`? YES, execute the block -> outputString = "-1,"
