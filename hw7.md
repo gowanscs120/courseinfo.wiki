@@ -2,6 +2,10 @@
 
 ## Objectives
 
+* All the usual object oriented structures (instance variables, methods, constructors, etc...)
+* Class Inheritance and Interface Inheritance
+* Exceptions
+
 ## Problem
 
 You will write a checkout system to support a Dessert Shop which sells candy by the pound, cookies by the dozen, ice cream, and sundaes.
