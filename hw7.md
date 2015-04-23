@@ -119,3 +119,7 @@ You will also write a `Checkout` class which maintains a list of DessertItems.
 * [Hw7Tests.java](Hw7Tests.java)
 * [CheckoutGUI.java](CheckoutGUI.java)
 * [DessertItem.java](DessertItem.java)
+
+## References
+
+* Original assignment, code, and documentation accredited to [http://www4.ncsu.edu/~spbalik/java/2_HW.html](http://www4.ncsu.edu/~spbalik/java/2_HW.html)
