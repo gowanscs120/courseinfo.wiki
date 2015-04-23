@@ -102,3 +102,16 @@ You will also write a `Checkout` class which maintains a list of DessertItems.
 * A class which does not compile and run with the provided classes will receive 0 points.
 * Points can be deducted for "cheating" the unit tests, poor variable names, and lack of comments.
 * I provided one test as an extra credit option, to sort the current list of items entered in the register by name.
+
+## Hints
+
+* Although it is not graded in this assignment, my hope is you see the value of thinking through the problem using UML. I suggest you map out your basic attributes, behaviors, classes, and their relationships in UML before getting started coding.
+* Use code generation both via UML, and the unit tests in eclipse. It will help get all the boiler plate code out of the way.
+* For the required sort, you do not need to implement your own sort. Think Comparable interface.
+* The extra credit sort is a bit trickier, and I did not show you in class how to change the sorting mechanism dynamically. That's why its extra credit. Do not attempt the extra credit until you have everything else complete and ready to turn in.
+
+## List of provided files for download
+
+* [Hw7Tests.java](Hw7Tests.java)
+* [CheckoutGUI.java](CheckoutGUI.java)
+* [DessertItem.java](DessertItem.java)
