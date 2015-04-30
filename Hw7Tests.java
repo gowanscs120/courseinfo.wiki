@@ -7,11 +7,11 @@ import org.junit.AfterClass;
 import org.junit.BeforeClass;
 import org.junit.Test;
 
-import edu.sbcc.hw7.solutions.Candy;
-import edu.sbcc.hw7.solutions.Checkout;
-import edu.sbcc.hw7.solutions.Cookie;
-import edu.sbcc.hw7.solutions.IceCream;
-import edu.sbcc.hw7.solutions.Sundae;
+import edu.sbcc.hw7.Candy;
+import edu.sbcc.hw7.Checkout;
+import edu.sbcc.hw7.Cookie;
+import edu.sbcc.hw7.IceCream;
+import edu.sbcc.hw7.Sundae;
 
 public class Hw7Tests {
 
@@ -365,7 +365,7 @@ public class Hw7Tests {
 	}
 
 	@AfterClass
-	public static void tearDownAfterClase() throws Exception {
+	public static void tearDownAfterClass() throws Exception {
 		System.out.println("You got a total score of " + (int) score + "/50.");
 	}
 
