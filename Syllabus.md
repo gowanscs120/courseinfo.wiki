@@ -100,23 +100,23 @@ Example 2:
 
 ## Course Schedule (Tentative)
 
-| Week | Topic                                  | Required Reading      |
-|:----:|:-----:                                 |:----------------:     |
-| 2    | Introduction                           | Chapter 1             |
-| 3    | Using Objects                          | Chapter 2             |
-| 4    | Implementing Classes                   | Chapter 3             |
-| 5    | Fundamental Data Types & Decisions     | Chapter 4 & 5         |
-| 6    | Loops, Arrays                          | Chapter 6, 7.1        |
-| 7    | Array, Array Lists, Hash Maps          | Chapter 7 & Online    |
-| 8    | MIDTERM                                | None                  |
-| 9    | Class Inheritance                      | Chapter 9             |
-| 10   | Spring Break                           | None                  |
-| 11   | Interfaces                             | Chapter 10            |
-| 12   | Input/Output and Exception Handling    | Chapter 11            |
-| 13   | Miscellaneous Topics                   | TBD                   |
-| 14   | Miscellaneous Topics                   | TBD                   |
-| 14   | Miscellaneous Topics                   | TBD                   |
-| 16   | FINAL (May 14th, 5:00 PM)              | Review                |
+| Week | Topic                                  | Required Reading          |
+|:----:|:-----:                                 |:----------------:         |
+| 2    | Introduction                           | Chapter 1                 |
+| 3    | Using Objects                          | Chapter 2                 |
+| 4    | Implementing Classes                   | Chapter 3                 |
+| 5    | Fundamental Data Types & Decisions     | Chapter 4 & 5             |
+| 6    | Loops, Arrays                          | Chapter 6, 7.1            |
+| 7    | Array, Array Lists, Hash Maps          | Chapter 7 & Online        |
+| 8    | MIDTERM                                | None                      |
+| 9    | Class Inheritance                      | Chapter 9                 |
+| 10   | Spring Break                           | None                      |
+| 11   | Class Inheritance                      | Chapter 9                 |
+| 12   | Interfaces                             | Chapter 10                |
+| 13   | Input/Output and Exception Handling    | Chapter 11                |
+| 14   | CLI, Gradle, Big-O, Regex              | None                      |
+| 15   | Review                                 | None                      |
+| 16   | FINAL (May 14th, 5:00 PM)              | Review                    |
 
 ## Cheating
 
