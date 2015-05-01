@@ -1,5 +1,12 @@
 # Lecture 10 - More on Class Inheritance, Intro to Interface Inhertiance
 
+# Objectives
+
+* Deeper look at class inheritance
+* Compile time type vs Runtime type
+* Abstract classes
+* Interfaces - Basics
+
 ## Lecture Slides
 
 ![Slide 1](cs120lecture10.001.jpg)
