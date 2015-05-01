@@ -1,13 +1,13 @@
 # Final Review
 
-The final will be during normal class hours on Thursday, December 18th.
+The final will be during normal class hours on Thursday, May 14th.
 
 The final will be 2 hours and 5 minutes long.
 
 If you are a DSPS student who needs extra time you need to provide me with a packet from DSPS to hold the exam and make arrangements to take the exam at the DSPS office.
 There is a link on the syllabus for DSPS instructions.
 This should be done 5 days prior to the exam.
-The deadline for making DSPS accommodation requests is Monday, December 8th.
+The deadline for making DSPS accommodation requests is Thursday, May 7th.
 Showing up to the exam with extended time requests will not be accepted.
 
 The final will be similar in structure to the Midterm.
